@@ -1,0 +1,14 @@
+interface:
+  display_name: NYC Property Due Diligence
+  short_description: Research NYC properties using public agency records
+  default_prompt: Use $nyc-property-due-diligence to research this NYC property using
+    official records.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
